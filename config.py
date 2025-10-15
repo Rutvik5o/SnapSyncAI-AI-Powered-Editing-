@@ -1,0 +1,1 @@
+ELEVENLABS_API_KEY = "put_here_your_elvenlabs_api_key"
